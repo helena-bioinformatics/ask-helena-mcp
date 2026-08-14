@@ -1,5 +1,9 @@
 # Ask Helena
 
+[![CI](https://github.com/helena-bioinformatics/ask-helena-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/helena-bioinformatics/ask-helena-mcp/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-1.0.4-6f42c1.svg)](https://registry.modelcontextprotocol.io/?q=io.github.helena-bioinformatics%2Fask-helena)
+
 Ask Helena is the official public, read-only MCP server from [Helena
 Bioinformatics](https://www.helena.bio) for questions about Helena Bioinformatics
 and its published products. It searches an approved public corpus and returns
@@ -29,13 +33,18 @@ citations and explicit limits returned by the server.
 ## Registry build
 
 The `Dockerfile` is a small distribution bridge for registries that build and
-inspect MCP servers from source. It runs a pinned version of
-[`mcp-proxy`](https://github.com/sparfenyuk/mcp-proxy) and connects its
-standard-input transport to the public Ask Helena Streamable HTTP endpoint.
+inspect MCP servers from source. It converts newline-delimited MCP messages on
+standard input to Streamable HTTP requests at the public Ask Helena endpoint.
+Successful JSON-RPC responses are passed through unchanged, including the
+canonical `initialize` identity and tool definitions.
 
 This repository contains no Ask Helena backend implementation, private corpus,
 credentials, internal algorithms, patient data or operational material.
 Clients with Streamable HTTP support should use the public endpoint directly.
+
+The Apache-2.0 license applies only to the files in this distribution bridge. It
+does not license Helena Bioinformatics products, private services, corpora,
+datasets, clinical workflows or backend implementations.
 
 ## Scope and safety
 
@@ -43,6 +52,10 @@ Ask Helena uses only approved public Helena Bioinformatics, Folklore and
 Evidence pages. It excludes Wiki and authenticated content, source code,
 backend details, internal algorithms, credentials, patient data, clinical
 records, write operations and stored conversations.
+
+The bridge accepts no endpoint override, credential or private host. It applies
+bounded one-megabyte messages, a finite upstream timeout and generic errors
+that do not expose upstream details.
 
 Ask Helena may explain public Folklore behavior. It does not perform live
 variant classification. Use the separate [Folklore Clinical Variant
@@ -55,6 +68,8 @@ public germline variant evidence and literature.
 - [Ask Helena](https://www.helena.bio/ask)
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.helena-bioinformatics%2Fask-helena)
 - [MCP Server Card](https://www.helena.bio/.well-known/mcp/server-card.json)
+- [Glama connector](https://glama.ai/mcp/connectors/io.github.helena-bioinformatics/ask-helena)
+- [MCPBeat monitor](https://mcpbeat.com/mcp-servers/helena-bioinformatics/ask-helena/)
 
 ## Contact
 

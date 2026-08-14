@@ -1,0 +1,10 @@
+Ask Helena MCP metadata bridge
+Copyright 2026 Helena Bioinformatics
+
+This repository distributes only public connection metadata and a pinned proxy
+bridge for the public Ask Helena endpoint. It does not distribute or license the
+Ask Helena backend, private corpus, Helena platform, Folklore platform, datasets,
+clinical workflows, trademarks or operational infrastructure.
+
+The bridge contains no third-party application dependency. Its container uses
+the official Python base image and the Python standard library.
