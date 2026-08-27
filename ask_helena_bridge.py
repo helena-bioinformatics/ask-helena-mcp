@@ -55,7 +55,7 @@ def _forward(payload: bytes) -> bytes | None:
         headers={
             "Accept": "application/json, text/event-stream",
             "Content-Type": "application/json",
-            "User-Agent": "ask-helena-mcp-bridge/1.0.4",
+            "User-Agent": "ask-helena-mcp-bridge/1.0.5",
         },
     )
     try:

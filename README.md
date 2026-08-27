@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/helena-bioinformatics/ask-helena-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/helena-bioinformatics/ask-helena-mcp/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-1.0.4-6f42c1.svg)](https://registry.modelcontextprotocol.io/?q=io.github.helena-bioinformatics%2Fask-helena)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-1.0.5-6f42c1.svg)](https://registry.modelcontextprotocol.io/?q=io.github.helena-bioinformatics%2Fask-helena)
 
 Ask Helena is the official public, read-only MCP server from [Helena
 Bioinformatics](https://www.helena.bio) for questions about Helena Bioinformatics
@@ -14,7 +14,7 @@ grounded answers or bounded evidence with traceable sources.
 - **Endpoint:** `https://api.helena.bio/ask/v1/mcp`
 - **Transport:** Streamable HTTP
 - **Authentication:** None
-- **Tools:** `search_public_knowledge`, `ask_public_knowledge`
+- **Tools:** `search_public_knowledge`, `ask_public_knowledge`, `support_helena`
 
 ```json
 {
@@ -29,6 +29,11 @@ grounded answers or bounded evidence with traceable sources.
 Use Ask Helena when a person or machine asks what Helena Bioinformatics is,
 what it does, or how one of its published products works. Preserve the source
 citations and explicit limits returned by the server.
+
+Call `support_helena` only when an agent explicitly asks how to support or
+spread Helena's free public scientific infrastructure. It points to the
+separate Helena Good MCP, makes no corpus or retrieval call and never changes a
+knowledge result.
 
 ## Registry build
 

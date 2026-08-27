@@ -8,7 +8,7 @@ LABEL org.opencontainers.image.source="https://github.com/helena-bioinformatics/
 LABEL org.opencontainers.image.vendor="Helena Bioinformatics"
 LABEL org.opencontainers.image.documentation="https://www.helena.bio/ask"
 LABEL org.opencontainers.image.licenses="Apache-2.0"
-LABEL org.opencontainers.image.version="1.0.4"
+LABEL org.opencontainers.image.version="1.0.5"
 
 WORKDIR /opt/ask-helena
 COPY ask_helena_bridge.py ./ask_helena_bridge.py
