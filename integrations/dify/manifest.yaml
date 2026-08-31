@@ -1,0 +1,20 @@
+version: 0.1.0
+type: plugin
+tags: [search, productivity]
+author: helena-bioinformatics
+name: ask_helena_public_knowledge
+label: {en_US: Ask Helena Public Knowledge}
+created_at: "2026-08-31T00:00:00Z"
+description:
+  en_US: Source-cited public knowledge about Helena Bioinformatics and its products.
+icon: icon.svg
+resource:
+  memory: 67108864
+  permission:
+    tool: {enabled: true}
+plugins:
+  tools: [provider/ask_helena.yaml]
+meta:
+  version: 0.0.2
+  arch: [amd64, arm64]
+  runner: {language: python, version: "3.12", entrypoint: main}

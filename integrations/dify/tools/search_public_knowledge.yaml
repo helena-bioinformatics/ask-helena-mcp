@@ -1,0 +1,29 @@
+identity:
+  name: search_public_knowledge
+  author: helena-bioinformatics
+  label: {en_US: Search Helena public sources}
+description:
+  human: {en_US: Find source-cited public information about Helena and its products.}
+  llm: Search approved Helena Bioinformatics public sources and return cited evidence without answering from model memory.
+parameters:
+  - name: question
+    type: string
+    required: true
+    label: {en_US: Question}
+    human_description: {en_US: Question about Helena Bioinformatics or a public product.}
+    llm_description: A question about Helena Bioinformatics, Noodle, Folklore, Evidence, or another published product.
+    form: llm
+  - name: site
+    type: select
+    required: false
+    default: all
+    options:
+      - {value: all, label: {en_US: All public sources}}
+      - {value: helena, label: {en_US: Helena}}
+      - {value: folklore, label: {en_US: Folklore}}
+      - {value: evidence, label: {en_US: Evidence}}
+    label: {en_US: Source site}
+    human_description: {en_US: Optional source-site filter.}
+    llm_description: Use all unless the user requests a specific Helena site.
+    form: llm
+extra: {python: {source: tools/search_public_knowledge.py}}

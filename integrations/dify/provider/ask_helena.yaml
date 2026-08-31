@@ -1,0 +1,12 @@
+identity:
+  author: helena-bioinformatics
+  name: ask_helena_public_knowledge
+  label: {en_US: Ask Helena}
+  description: {en_US: Official source-cited public knowledge from Helena Bioinformatics.}
+  icon: icon.svg
+  tags: [search]
+credentials_for_provider: {}
+tools:
+  - tools/search_public_knowledge.yaml
+  - tools/ask_public_knowledge.yaml
+extra: {python: {source: provider/ask_helena.py}}
