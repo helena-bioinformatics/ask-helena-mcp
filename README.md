@@ -1,4 +1,6 @@
 # Ask Helena
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-helena-bioinformatics-ask-helena-mcp-cc3bb9c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-helena-bioinformatics-ask-helena-mcp-cc3bb9c3)
+
 
 [![CI](https://github.com/helena-bioinformatics/ask-helena-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/helena-bioinformatics/ask-helena-mcp/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
